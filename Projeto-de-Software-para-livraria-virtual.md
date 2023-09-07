@@ -1,0 +1,10 @@
+# O que é o projeto?
+Nosso projeto visa criar um software para uma livraria virtual que que permita aos clientes buscar, comprar, reservar e gerenciar livros, bem como facilitar as operações internas da livraria, incluindo o gerenciamento de estoque e o atendimento ao cliente. Consideramos que os atores que farão uso do sistema são: cliente, funcionário da livraria, gerente da livraria, sistema de faturamento, sistema de entregas e sistema de reservas.
+
+# Membros da equipe:
+
+## David Pessoa
+Estudante de Ciências da Computação e técnico em eletrônica. Atualmente, participa do programa de Residência de Software da Empresa Júnior Mackleaps e exerce monitoria da disciplina de Algoritmos e Programação II. Também realizou uma pesquisa de iniciação científica com o objetivo de avaliar a usabilidade em jogos digitais para idosos.  
+TIA: 32253133
+
+<!--coloquem seus minicurrículos-->
