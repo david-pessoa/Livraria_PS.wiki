@@ -18,7 +18,7 @@ Para este projeto, foram propostos três cenários de caso de uso para os casos 
 # Membros da equipe:
 
 ## David Pessoa
-Estudante de Ciências da Computação e técnico em eletrônica. Atualmente, participa do programa de Residência de Software da Empresa Júnior Mackleaps e exerce monitoria da disciplina de Algoritmos e Programação II. Também realizou uma pesquisa de iniciação científica com o objetivo de avaliar a usabilidade em jogos digitais para idosos.
+Estudante de Ciências da Computação e técnico em eletrônica. Atualmente, participa do programa de Residência de Software da Empresa Júnior Mackleaps e exerce monitoria da disciplina de Algoritmos e Programação II. Também realizou uma pesquisa de iniciação científica com o objetivo de avaliar a usabilidade em jogos digitais para idosos.  
 TIA: 32253133
 
 <!--coloquem seus minicurrículos-->
