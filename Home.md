@@ -1,4 +1,4 @@
-# O que é o projeto?
+# Projeto de Software de Livraria Virtual
 Nosso projeto visa criar um software para uma livraria virtual que que permita aos clientes buscar, comprar, reservar e gerenciar livros, bem como facilitar as operações internas da livraria, incluindo o gerenciamento de estoque e o atendimento ao cliente. Consideramos que os atores que farão uso do sistema são: cliente, funcionário da livraria, gerente da livraria, sistema de faturamento, sistema de entregas e sistema de reservas.
 
 # Membros da equipe:
