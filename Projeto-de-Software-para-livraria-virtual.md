@@ -11,4 +11,8 @@ TIA: 32253133
 Estudante de Ciências da Computação e super simpático.
 TIA: 32207840
 
+## João Victor Dallapé Madeira
+Estudante de Ciências da Computação.
+TIA: 32209592
+
 <!--coloquem seus minicurrículos-->
