@@ -9,6 +9,6 @@ TIA: 32253133
 
 ## Arthur
 Estudante de Ciências da Computação e super simpático.
-TIA: 32253133
+TIA: 32207840
 
 <!--coloquem seus minicurrículos-->
