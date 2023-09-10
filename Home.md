@@ -14,7 +14,7 @@ Estudante de Ciências da Computação e estagiário em desenvolvimento de softw
 TIA: 32207840
 
 ## João Victor Dallapé Madeira
-Estudante de Ciências da Computação.
+Estudante de Ciências da Computação, realizei o curso do FreeCodeCamp de Ciências da computação com Python, o curso de introdução a CyberSegurança da CISCO, atualmente estou realizando o curso de Análise de dados com Python do FreeCodeCamp, procurando por estágio.
 TIA: 32209592
 
 <!--coloquem seus minicurrículos-->
