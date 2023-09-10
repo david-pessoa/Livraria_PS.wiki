@@ -10,6 +10,7 @@ TIA: 32253133
 
 ## Arthur de Pina Balduino Leitão
 Estudante de Ciências da Computação e estagiário em desenvolvimento de software na Nelogica. Aprovado em primeiro lugar através do ENEM para Ciências da Computação na Universidade Presbiteriana Mackenzie. Antes disso fiz um semestre de Engenharia de Computação na UFG. Medalhista na Olimpíada Canguru de Matemática. Relatório nota 4.5/5 na International Young Physicists’ Tournament.
+
 TIA: 32207840
 
 ## João Victor Dallapé Madeira
