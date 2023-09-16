@@ -4,7 +4,8 @@ Os cenários de caso de uso, também chamados de instâncias de caso de uso, sã
 <!--Descrição do cenário-->
 
 # Finalizar Compra
-## Neste cenário de caso de uso, o cliente
+Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam em seu carrinho. 
+!(https://github.com/david-pessoa/Livraria_PS/blob/main/Caso%20de%20Uso%20Finalizar%20Compra.pdf)[Clique aqui para acessar o caso de uso]
 
 # Realizar Reserva
 <!--Descrição do cenário-->
