@@ -4,7 +4,7 @@ Os cenários de caso de uso, também chamados de instâncias de caso de uso, sã
 <!--Descrição do cenário-->
 
 # Finalizar Compra
-<!--Descrição do cenário-->
+## Neste cenário de caso de uso, o cliente
 
 # Realizar Reserva
 <!--Descrição do cenário-->
