@@ -3,7 +3,7 @@ Nosso projeto visa criar um software para uma livraria virtual que que permita a
 
 # Membros da equipe:
 
-## David Varão Lima Bentes Pessoa
+## [David Varão Lima Bentes Pessoa](https://github.com/david-pessoa)
 Estudante de Ciências da Computação e técnico em eletrônica. Atualmente, participa do programa de Residência de Software da Empresa Júnior Mackleaps e exerce monitoria da disciplina de Algoritmos e Programação II. Também realizou uma pesquisa de iniciação científica com o objetivo de avaliar a usabilidade em jogos digitais para idosos.
 
 TIA: 32253133
@@ -13,7 +13,7 @@ Estudante de Ciências da Computação e estagiário em desenvolvimento de softw
 
 TIA: 32207840
 
-## João Victor Dallapé Madeira
+## [João Victor Dallapé Madeira](https://github.com/Zearus)
 Estudante de Ciências da Computação, realizei o curso do FreeCodeCamp de Ciências da computação com Python, o curso de introdução a CyberSegurança da CISCO, atualmente estou realizando o curso de Análise de dados com Python do FreeCodeCamp, procurando por estágio.
 
 TIA: 32209592
