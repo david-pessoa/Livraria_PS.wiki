@@ -8,7 +8,7 @@ Estudante de Ciências da Computação e técnico em eletrônica. Atualmente, pa
 
 TIA: 32253133
 
-## Arthur de Pina Balduino Leitão
+## [Arthur de Pina Balduino Leitão](github.com/arthurdepina)
 Estudante de Ciências da Computação e estagiário em desenvolvimento de software na Nelogica. Aprovado em primeiro lugar através do ENEM para Ciências da Computação na Universidade Presbiteriana Mackenzie. Medalhista na Olimpíada Canguru de Matemática. Relatório nota 4.5/5 na International Young Physicists’ Tournament. Eu gosto de café, xadrez e livros.
 
 TIA: 32207840
