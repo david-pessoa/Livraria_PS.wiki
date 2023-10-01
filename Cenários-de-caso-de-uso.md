@@ -5,7 +5,7 @@ Neste cenário de caso de uso...
 
 # Realizar Compra
 Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam em seu carrinho.  
-[Clique aqui para acessar o caso de uso Finalizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Finalizar%20Compra.pdf)
+[Clique aqui para acessar o caso de uso Finalizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Realizar%20Compra.pdf)
 
 # Realizar Reserva
 <!--Descrição do cenário-->
