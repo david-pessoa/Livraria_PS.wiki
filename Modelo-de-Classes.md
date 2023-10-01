@@ -1,9 +1,9 @@
 # Diagrama do modelo de classes
-
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20classes.png)
 
 # Dicionário do modelo de classes
 
-[Clique aqui para acessar o documento PDF contendo o dicionário do modelo de classes]()
+[Clique aqui para acessar o documento PDF contendo o dicionário do modelo de classes](https://github.com/david-pessoa/Livraria_PS/blob/main/Dicion%C3%A1rio%20do%20modelo.pdf)
 
 ## Cliente
 A classe Cliente representa um usuário com seus dados registrados no sistema. Um cliente pode fazer compras, gerenciar sua conta, visualizar seus pedidos, reservar um livro, entre outras funcionalidades relacionadas ao comércio eletrônico.
