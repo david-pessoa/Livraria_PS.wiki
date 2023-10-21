@@ -8,6 +8,8 @@ Neste cenário de caso de uso, o cliente cancela um pedido já feito em menos de
 Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam em seu carrinho.  
 [Clique aqui para acessar o caso de uso Realizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Realizar%20CompraCorrigido.pdf)
 
+[](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20compra.png)
+
 [Clique aqui para editar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1QnqHlYjBAz4vgoy2Tamp5dzO6Mcli68F/view?usp=sharing)
 
 # Realizar Reserva
