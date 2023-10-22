@@ -1,7 +1,7 @@
 Os cenários de caso de uso, também chamados de instâncias de caso de uso, são a descrição de uma das maneiras pelas quais um caso de uso pode ser utilizado. Para nosso projeto, escolhemos criar cenários para três casos de uso: Cancelar pedido, Finalizar compra e Realizar reserva. Nesta página também constam os diagramas de sequência de cada cenário
 
 # Cancelar Pedido
-Neste cenário de caso de uso, o cliente cancela um pedido já feito em menos de 7 dias após a compra do produto.  
+Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
 [Clique aqui para acessar o caso de uso Cancelar Pedido](https://github.com/david-pessoa/Livraria_PS/blob/main/UC003%20-%20Caso%20de%20Uso%20Cancelar%20Pedido.pdf)
 
 # Realizar Compra
