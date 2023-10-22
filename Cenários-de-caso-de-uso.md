@@ -4,6 +4,8 @@ Os cenários de caso de uso, também chamados de instâncias de caso de uso, sã
 Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
 [Clique aqui para acessar o caso de uso Cancelar Pedido](https://github.com/david-pessoa/Livraria_PS/blob/main/UC003%20-%20Caso%20de%20Uso%20Cancelar%20Pedido.pdf)
 
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Sequencia%20--%20UC003.png)
+
 # Realizar Compra
 Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam em seu carrinho.  
 [Clique aqui para acessar o caso de uso Realizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Realizar%20CompraCorrigido.pdf)
