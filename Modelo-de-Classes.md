@@ -1,5 +1,5 @@
 # Diagrama do modelo de classes
-![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20classes.png)
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Classes.png)
 
 [Clique aqui para editar o diagrama do modelo de classes](https://drive.google.com/file/d/1LJ8v-vyJk85F3D7P805EloK5k0qDzLhG/view?usp=sharing)
 
