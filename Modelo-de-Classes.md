@@ -5,7 +5,7 @@
 
 # Dicionário do modelo de classes
 
-[Clique aqui para acessar o documento PDF contendo o dicionário do modelo de classes](https://github.com/david-pessoa/Livraria_PS/blob/main/Dicion%C3%A1rio%20do%20modelo.pdf)
+[Clique aqui para acessar o documento PDF contendo o dicionário do modelo de classes](https://github.com/david-pessoa/Livraria_PS/blob/main/Diciona%CC%81rio%20do%20modelo%20de%20classes.pdf)
 
 
 
