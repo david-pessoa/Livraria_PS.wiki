@@ -2,7 +2,7 @@ Os cenários de caso de uso, também chamados de instâncias de caso de uso, sã
 
 # Realizar Compra
 Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam em seu carrinho.  
-[Clique aqui para acessar o caso de uso Realizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Realizar%20CompraCorrigido.pdf)
+[Clique aqui para acessar a especificação do cenário do caso de uso Realizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Realizar%20CompraCorrigido.pdf)
 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20compra.png)
 
@@ -10,12 +10,12 @@ Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam
 
 # Realizar Reserva
 Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se encontra fora do estoque para que ele possa, no futuro, ser alertado caso o livro volte a estar disponível.  
-[Clique aqui para acessar o caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20Uso%20Realizar%20Reserva.pdf)
+[Clique aqui para acessar a especificação do cenário do caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20Uso%20Realizar%20Reserva.pdf)
 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequ%C3%AAncia%20RealizaReserva.drawio.png)
 
 # Cancelar Pedido
 Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
-[Clique aqui para acessar o caso de uso Cancelar Pedido](https://github.com/david-pessoa/Livraria_PS/blob/main/UC003%20-%20Caso%20de%20Uso%20Cancelar%20Pedido.pdf)
+[Clique aqui para acessar a especificação do cenário do caso de uso Cancelar Pedido](https://github.com/david-pessoa/Livraria_PS/blob/main/UC003%20-%20Caso%20de%20Uso%20Cancelar%20Pedido.pdf)
 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Sequencia%20--%20UC003.png)
