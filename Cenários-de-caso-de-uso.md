@@ -8,12 +8,11 @@ Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam
 
 [Clique aqui para editar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1QnqHlYjBAz4vgoy2Tamp5dzO6Mcli68F/view?usp=sharing)
 
-# Realizar Reserva - João Victor
+# Realizar Reserva - João Victor Dallapé Madeira
 Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se encontra fora do estoque para que ele possa, no futuro, ser alertado caso o livro volte a estar disponível.  
 [Clique aqui para acessar a especificação do cenário do caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20uso%20Realizar%20Reserva.pdf)
 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20reserva.drawio.png)
-João Victor Dallapé Madeira
 
 # Cancelar Pedido - Arthur de Pina
 Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
