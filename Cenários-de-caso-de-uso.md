@@ -18,4 +18,4 @@ Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se en
 Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
 [Clique aqui para acessar a especificação do cenário do caso de uso Cancelar Pedido](https://github.com/david-pessoa/Livraria_PS/blob/main/UC003%20-%20Caso%20de%20Uso%20Cancelar%20Pedido%20(2).pdf)
 
-![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Sequencia%20--%20UC003.png)
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Sequencia%20Cancelar%20Compra.png)
