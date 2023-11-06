@@ -13,6 +13,7 @@ Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se en
 [Clique aqui para acessar a especificação do cenário do caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20Uso%20Realizar%20Reserva.pdf)
 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20reserva.drawio.png)
+João Victor Dallapé Madeira
 
 # Cancelar Pedido
 Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
