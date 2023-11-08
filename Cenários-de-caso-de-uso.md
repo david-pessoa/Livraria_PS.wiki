@@ -4,9 +4,13 @@ Os cenários de caso de uso, também chamados de instâncias de caso de uso, sã
 Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam em seu carrinho.  
 [Clique aqui para acessar a especificação do cenário do caso de uso Realizar Compra](https://github.com/david-pessoa/Livraria_PS/blob/main/UC001%20-%20Caso%20de%20Uso%20Realizar%20CompraCorrigido.pdf)
 
+### Diagrama de sequência até o `<<Boundary>>`
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20compra.png)
 
-[Clique aqui para editar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1QnqHlYjBAz4vgoy2Tamp5dzO6Mcli68F/view?usp=sharing)
+### Diagrama de sequência expandido
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20compra%20expandido.png)
+
+[Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1QnqHlYjBAz4vgoy2Tamp5dzO6Mcli68F/view?usp=sharing)
 
 # Realizar Reserva - João Victor Dallapé Madeira
 Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se encontra fora do estoque para que ele possa, no futuro, ser alertado caso o livro volte a estar disponível.  
