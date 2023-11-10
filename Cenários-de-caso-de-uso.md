@@ -16,10 +16,10 @@ Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam
 Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se encontra fora do estoque para que ele possa, no futuro, ser alertado caso o livro volte a estar disponível.  
 [Clique aqui para acessar a especificação do cenário do caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20uso%20Realizar%20Reserva.pdf)
 
-###Diagrama de sequência até '<<boundary>>'
+### Diagrama de sequência até '<<boundary>>'
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20reserva.drawio.png)
 
-###Diagrama de sequência expandido
+### Diagrama de sequência expandido
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequ%C3%AAncia%20expandido%20realizar%20reserva.drawio.png)
 
 # Cancelar Pedido - Arthur de Pina
