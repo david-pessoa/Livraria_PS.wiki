@@ -13,7 +13,7 @@ Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam
 [Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1QnqHlYjBAz4vgoy2Tamp5dzO6Mcli68F/view?usp=sharing)
 
 ### Diagrama de classes de projeto
-![]()
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20classes%20de%20projeto%20realizar%20compra.png)
 [Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Realizar Compra](https://app.diagrams.net/#G11zBaMWOoCK2I9EG7KcneiOvOxSSbR1Rk)
 
 # Realizar Reserva - João Victor Dallapé Madeira
