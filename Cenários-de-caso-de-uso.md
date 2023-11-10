@@ -12,6 +12,10 @@ Neste cenário de caso de uso, o cliente realiza a compra dos livros que constam
 
 [Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1QnqHlYjBAz4vgoy2Tamp5dzO6Mcli68F/view?usp=sharing)
 
+### Diagrama de classes de projeto
+![]()
+[Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Realizar Compra](https://app.diagrams.net/#G11zBaMWOoCK2I9EG7KcneiOvOxSSbR1Rk)
+
 # Realizar Reserva - João Victor Dallapé Madeira
 Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se encontra fora do estoque para que ele possa, no futuro, ser alertado caso o livro volte a estar disponível.  
 [Clique aqui para acessar a especificação do cenário do caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20uso%20Realizar%20Reserva.pdf)
