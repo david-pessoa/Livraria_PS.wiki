@@ -40,5 +40,8 @@ Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Sequencia%20--%20UC003.png)
 
 ### Diagrama de sequência expandido
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20Sequencia%20--%20UC003%20expandido.png)
+[Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Cancelar Pedido]
+(https://drive.google.com/file/d/1jN0Wi77CvGL818GvHH7TD1VytMJBMV93/view?usp=sharing)
 
 ### Diagrama de classes de projeto
