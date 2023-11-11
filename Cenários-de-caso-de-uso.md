@@ -44,5 +44,5 @@ Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 
 [Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1J9SWNkcWLQJk8zsyY3Xso2Ep7wvY3JJ0/view?usp=sharing)
 
 ### Diagrama de classes de projeto
-![](https://github.com/david-pessoa/Livraria_PS/blob/main/diagrama%20de%20classes%20de%20projeto%20Cancelar%20Pedido%20alt%20v1.png)
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/diagrama%20de%20classes%20de%20projeto%20Cancelar%20Pedido%20alt%20v1.0.png)
 [Clique aqui para editar/visualizar o diagrama classes de projeto do caso de Cancelar Pedido](https://drive.google.com/file/d/1j24nX_r5NnEQNk7DzXDZYr4WytBCNTl3/view?usp=sharing)
