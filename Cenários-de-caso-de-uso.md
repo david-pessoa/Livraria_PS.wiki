@@ -29,8 +29,7 @@ Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se en
 
 ### Diagrama de classes de projeto
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/DiagramaProjetoRealizaReserva.drawio.png)
-[Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Realizar Reserva]
-(https://drive.google.com/file/d/1nYqelxvRdh6TVlKzKtTVvhSr0DfksP-K/view?usp=sharing)
+[Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Realizar Reserva](https://drive.google.com/file/d/1nYqelxvRdh6TVlKzKtTVvhSr0DfksP-K/view?usp=sharing)
 
 # Cancelar Pedido - Arthur de Pina
 Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 dias.  
