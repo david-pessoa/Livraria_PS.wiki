@@ -29,7 +29,7 @@ Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se en
 
 ### Diagrama de classes de projeto
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/DiagramaProjetoRealizaReserva.drawio.png)
-[Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Realizar Compra]
+[Clique aqui para editar/visualizar o diagrama de classes de projeto do caso de uso Realizar Reserva]
 (https://drive.google.com/file/d/1nYqelxvRdh6TVlKzKtTVvhSr0DfksP-K/view?usp=sharing)
 
 # Cancelar Pedido - Arthur de Pina
@@ -41,7 +41,7 @@ Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 
 
 ### Diagrama de sequência expandido
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Cancelar%20Compra%20-%20Expandido%20Diagrama%20de%20Sequencia.png)
-[Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Realizar Compra](https://drive.google.com/file/d/1J9SWNkcWLQJk8zsyY3Xso2Ep7wvY3JJ0/view?usp=sharing)
+[Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Cancelar Compra](https://drive.google.com/file/d/1J9SWNkcWLQJk8zsyY3Xso2Ep7wvY3JJ0/view?usp=sharing)
 
 ### Diagrama de classes de projeto
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/diagrama%20de%20classes%20de%20projeto%20Cancelar%20Pedido%20alt%20v1.0.png)
