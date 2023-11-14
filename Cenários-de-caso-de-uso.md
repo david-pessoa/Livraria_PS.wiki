@@ -34,10 +34,8 @@ Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Cancelar%20Compra%20-%20Expandido%20Diagrama%20de%20Sequencia.png)
 [Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Cancelar Compra](https://drive.google.com/file/d/1J9SWNkcWLQJk8zsyY3Xso2Ep7wvY3JJ0/view?usp=sharing)
 
-### Diagrama de classes de projeto
+# Diagrama de classes de projeto
 O diagrama de classes de projeto foi realizado com base nos diagramas sequência presentes na seção de cenários de caso de uso
-
-## Diagrama de Classes de Projeto
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20classes%20de%20projeto_new.drawio.png)
 
 [Clique aqui para editar/visualizar o diagrama de classes de projeto](https://app.diagrams.net/#G1FS7pwgosYG7U4qYkNltyYdcu00wd-dHh)
