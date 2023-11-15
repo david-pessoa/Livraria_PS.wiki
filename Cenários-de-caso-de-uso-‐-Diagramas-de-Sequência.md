@@ -31,5 +31,5 @@ Neste cenário de caso de uso, o cliente cancela um pedido feito há menos de 7 
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/ALTERNATIVO%20diagramaSequencia%20Cancelar%20Pedido.png)
 
 ### Diagrama de sequência expandido
-![](https://github.com/david-pessoa/Livraria_PS/blob/main/Cancelar%20Compra%20-%20Expandido%20Diagrama%20de%20Sequencia.png)
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/UC003%20Cancelar%20Pedido%20Expandido%20Diagrama%20de%20Sequencia.drawio.png)
 [Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Cancelar Compra](https://drive.google.com/file/d/1J9SWNkcWLQJk8zsyY3Xso2Ep7wvY3JJ0/view?usp=sharing)
