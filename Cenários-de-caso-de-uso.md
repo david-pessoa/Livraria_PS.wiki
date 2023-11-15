@@ -17,7 +17,7 @@ Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se en
 [Clique aqui para acessar a especificação do cenário do caso de uso Realizar Reserva](https://github.com/david-pessoa/Livraria_PS/blob/main/UC002%20-%20Caso%20de%20uso%20Realizar%20Reserva.pdf)
 
 ### Diagrama de sequência até `<<boundary>>`
-![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20reserva.drawio.png)
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/DiagramaSequenciaRealizarReserva.drawio.png)
 
 ### Diagrama de sequência expandido
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/DiagramaRealizarReservaExpandido.drawio.png)
