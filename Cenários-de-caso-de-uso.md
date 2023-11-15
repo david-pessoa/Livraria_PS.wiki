@@ -20,7 +20,7 @@ Neste cenário de caso de uso, o cliente realiza a reserva de um livro que se en
 ![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequencia%20realizar%20reserva.drawio.png)
 
 ### Diagrama de sequência expandido
-![](https://github.com/david-pessoa/Livraria_PS/blob/main/Diagrama%20de%20sequ%C3%AAncia%20expandido%20realizar%20reserva.drawio.png)
+![](https://github.com/david-pessoa/Livraria_PS/blob/main/DiagramaRealizarReservaExpandido.drawio.png)
 [Clique aqui para editar/visualizar o diagrama de sequência do caso de uso Realizar Reserva](https://drive.google.com/file/d/1VjlSWdFPC_OepvlSYIWYotFmYUQ5tFLQ/view?usp=sharing)
 
 # Cancelar Pedido - Arthur de Pina
